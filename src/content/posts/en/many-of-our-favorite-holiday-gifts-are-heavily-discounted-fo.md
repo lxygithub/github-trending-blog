@@ -5,7 +5,7 @@ description: "Cyber Monday offers the final chance to save big on tech. We've ro
 tags: [cyber monday, deals, holiday gadgets, tech shopping]
 slug: "many-of-our-favorite-holiday-gifts-are-heavily-discounted-fo"
 author: ""
-image: "/images/posts/many-of-our-favorite-holiday-gifts-are-heavily-discounted-fo.png"
+image: "/images/posts/many-of-our-favorite-holiday-gifts-are-heavily-discounted-fo.webp"
 locale: "en"
 ---
 Cyber Monday serves as the final sprint for holiday shoppers looking to secure the best deals before the season comes to a close. However, navigating the endless scroll of discounts to find genuine value can be a daunting task. To save you time, we have revisited our comprehensive holiday gift guides and curated a list of the most significant price drops on tech gadgets we have recommended over the years.

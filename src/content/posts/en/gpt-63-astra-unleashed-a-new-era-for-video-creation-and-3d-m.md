@@ -5,7 +5,7 @@ description: "Explore the capabilities of GPT-6.3 Astra, the latest generative A
 tags: [gpt-6.3, astra, generative ai, video creation, 3d modeling, machine learning, devtools]
 slug: "gpt-63-astra-unleashed-a-new-era-for-video-creation-and-3d-m"
 author: ""
-image: "/images/posts/gpt-63-astra-unleashed-a-new-era-for-video-creation-and-3d-m.png"
+image: "/images/posts/gpt-63-astra-unleashed-a-new-era-for-video-creation-and-3d-m.webp"
 locale: "en"
 ---
 The generative AI landscape has been evolving at a breakneck pace, but the arrival of GPT-6.3 Astra signals a definitive leap forward. This latest iteration of OpenAI’s flagship model is not just an incremental update; it is a paradigm shift in how developers interact with multimodal data. According to recent analysis by industry experts, Astra has proven to be a formidable tool, specifically excelling in complex video generation and intricate 3D modeling tasks.

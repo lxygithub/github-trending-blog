@@ -5,7 +5,7 @@ description: "House House confirms the removal of their popular title 'Untitled 
 tags: [untitled goose game, house house, xbox store, game development, bds movement, industry news]
 slug: "untitled-goose-game-pulled-from-xbox-store-following-bds-boy"
 author: ""
-image: "/images/posts/untitled-goose-game-pulled-from-xbox-store-following-bds-boy.png"
+image: "/images/posts/untitled-goose-game-pulled-from-xbox-store-following-bds-boy.webp"
 locale: "en"
 ---
 In a significant move affecting digital storefronts, Australian studio House House has officially delisted their critically acclaimed title, *Untitled Goose Game*, from the Microsoft Xbox Store. The decision comes as a result of the Palestinian-led Boycott, Divestment, and Sanctions (BDS) movement.

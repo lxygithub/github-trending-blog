@@ -5,7 +5,7 @@ description: "Kagi, known for its search engine and Orion browser, has launched 
 tags: [kagi, privacy, email, gmail alternative, open standards]
 slug: "kagi-mail-a-privacy-first-gmail-alternative-arrives-in-publi"
 author: ""
-image: "/images/posts/kagi-mail-a-privacy-first-gmail-alternative-arrives-in-publi.png"
+image: "/images/posts/kagi-mail-a-privacy-first-gmail-alternative-arrives-in-publi.webp"
 locale: "en"
 ---
 Kagi, the company behind the privacy-focused Orion browser and a popular alternative to Google Search, is expanding its ecosystem with a new offering. Today, the company announced the public beta launch of Kagi Mail, a direct competitor to Google’s ubiquitous Gmail service.

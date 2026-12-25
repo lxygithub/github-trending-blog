@@ -5,7 +5,7 @@ description: "Black Friday is officially in full swing. We have curated the lowe
 tags: [black friday, deals, tech, cyber monday]
 slug: "black-friday-2024-the-absolute-best-tech-deals-weve-found-so"
 author: ""
-image: "/images/posts/black-friday-2024-the-absolute-best-tech-deals-weve-found-so.png"
+image: "/images/posts/black-friday-2024-the-absolute-best-tech-deals-weve-found-so.webp"
 locale: "en"
 ---
 The floodgates have officially opened. After weeks of waiting, the absolute best Black Friday deals are now live across the board. Whether you are looking to upgrade your home entertainment system or finally snag that new console, this is the moment to capitalize on the lowest prices of the year.

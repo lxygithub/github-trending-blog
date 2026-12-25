@@ -5,7 +5,7 @@ description: "China has confirmed a test of a space weapon system in late Octobe
 tags: [china, space weapon, asat, space defense, technology news]
 slug: "china-conducts-significant-space-weapon-test-in-mid-orbit-wh"
 author: ""
-image: "/images/posts/china-conducts-significant-space-weapon-test-in-mid-orbit-wh.png"
+image: "/images/posts/china-conducts-significant-space-weapon-test-in-mid-orbit-wh.webp"
 locale: "en"
 ---
 In a move that has garnered significant attention within the global technology and defense communities, Chinese authorities have confirmed the testing of a new space weapon system. The event, which took place in late October, marks a notable development in the ongoing militarization of Earth's orbit.

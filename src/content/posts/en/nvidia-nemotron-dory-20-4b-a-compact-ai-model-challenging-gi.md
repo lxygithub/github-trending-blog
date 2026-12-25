@@ -5,7 +5,7 @@ description: "Nvidia has unveiled the Dory 2.0 4B model in GGUF format, offering
 tags: [nvidia, ai, machine learning, small language models, gguf, open source, local llms]
 slug: "nvidia-nemotron-dory-20-4b-a-compact-ai-model-challenging-gi"
 author: ""
-image: "/images/posts/nvidia-nemotron-dory-20-4b-a-compact-ai-model-challenging-gi.png"
+image: "/images/posts/nvidia-nemotron-dory-20-4b-a-compact-ai-model-challenging-gi.webp"
 locale: "en"
 ---
 The race for efficient, high-performance artificial intelligence models continues to heat up. In a significant development for developers and AI enthusiasts, Nvidia has released a new iteration of its Nemotron Labs series: the Dory 2.0 4B.

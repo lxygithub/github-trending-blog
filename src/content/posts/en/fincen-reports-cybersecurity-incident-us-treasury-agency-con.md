@@ -5,7 +5,7 @@ description: "The Financial Crimes Enforcement Network (FinCEN) has confirmed a 
 tags: [fincen, cybersecurity, us treasury, data breach, government it, security news]
 slug: "fincen-reports-cybersecurity-incident-us-treasury-agency-con"
 author: ""
-image: "/images/posts/fincen-reports-cybersecurity-incident-us-treasury-agency-con.png"
+image: "/images/posts/fincen-reports-cybersecurity-incident-us-treasury-agency-con.webp"
 locale: "en"
 ---
 In a significant update for the public sector and the cybersecurity community, the Financial Crimes Enforcement Network (FinCEN) has disclosed the investigation of a cybersecurity incident. Operating under the U.S. Department of the Treasury, FinCEN announced on Tuesday that it is probing an event involving unauthorized access to a limited subset of its systems.

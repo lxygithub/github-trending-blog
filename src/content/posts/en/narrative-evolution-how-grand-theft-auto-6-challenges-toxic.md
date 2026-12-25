@@ -5,7 +5,7 @@ description: "An analysis of the new ‘Grand Theft Auto 6’ storyline, reveali
 tags: [grand theft auto 6, game design, narrative mechanics, gaming culture]
 slug: "narrative-evolution-how-grand-theft-auto-6-challenges-toxic"
 author: ""
-image: "/images/posts/narrative-evolution-how-grand-theft-auto-6-challenges-toxic.png"
+image: "/images/posts/narrative-evolution-how-grand-theft-auto-6-challenges-toxic.webp"
 locale: "en"
 ---
 The gaming world has been abuzz with the trailer and subsequent reveal of **Grand Theft Auto 6**, not just for its graphics or setting, but for its surprisingly grounded narrative approach. While the franchise is notorious for its irreverence, the latest entry appears to be pivoting away from the typical "bad boy" archetype, sparking a heated debate about the role of respect in modern storytelling.

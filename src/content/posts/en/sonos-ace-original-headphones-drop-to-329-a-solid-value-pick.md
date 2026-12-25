@@ -5,7 +5,7 @@ description: "Sonos has slashed the price of its original Ace headphones by $120
 tags: [sonos, headphones, audio, hardware deals]
 slug: "sonos-ace-original-headphones-drop-to-329-a-solid-value-pick"
 author: ""
-image: "/images/posts/sonos-ace-original-headphones-drop-to-329-a-solid-value-pick.png"
+image: "/images/posts/sonos-ace-original-headphones-drop-to-329-a-solid-value-pick.webp"
 locale: "en"
 ---
 Audio enthusiasts have a new reason to celebrate, as the Sonos Ace headphones are currently steeply discounted. For a limited time, the original model is available for $120 off, bringing the price down to $329. This price reduction makes the device significantly more accessible, though there is a specific caveat regarding color availability.

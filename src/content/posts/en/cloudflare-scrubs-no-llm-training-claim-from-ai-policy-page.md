@@ -5,7 +5,7 @@ description: "Cloudflare quietly updated its Responsible AI hub, removing a key 
 tags: [cloudflare, llms, machine learning, data privacy]
 slug: "cloudflare-scrubs-no-llm-training-claim-from-ai-policy-page"
 author: ""
-image: "/images/posts/cloudflare-scrubs-no-llm-training-claim-from-ai-policy-page.png"
+image: "/images/posts/cloudflare-scrubs-no-llm-training-claim-from-ai-policy-page.webp"
 locale: "en"
 ---
 In the rapidly evolving landscape of artificial intelligence, trust is often the currency of the market. For developers and enterprises relying on cloud infrastructure, knowing where their data ends up is a critical concern. Recently, a subtle but significant change was detected on Cloudflare's official "Responsible AI" trust hub page, sparking conversation among the tech community regarding data privacy policies.

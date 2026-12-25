@@ -5,7 +5,7 @@ description: "Speculation is rife as the AI community examines leaked details of
 tags: [google, artificial intelligence, machine learning, gemini 4, anthropic]
 slug: "gemini-4-neon-a-potential-game-changer-in-the-opus-55-race"
 author: ""
-image: "/images/posts/gemini-4-neon-a-potential-game-changer-in-the-opus-55-race.png"
+image: "/images/posts/gemini-4-neon-a-potential-game-changer-in-the-opus-55-race.webp"
 locale: "en"
 ---
 The race for the most advanced artificial intelligence model shows no signs of slowing down. Recent analyses have turned the spotlight on Google's upcoming Gemini 4 Neon, proposing that it may be positioned as a direct competitor to Anthropic’s highly anticipated Opus 5.5.

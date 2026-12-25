@@ -5,7 +5,7 @@ description: "A deep dive into how the Sidewalk Archive captures the evolution o
 tags: [digital preservation, history, early cinema, web archiving]
 slug: "preserving-the-past-exploring-the-sidewalk-archives-journey"
 author: ""
-image: "/images/posts/preserving-the-past-exploring-the-sidewalk-archives-journey.png"
+image: "/images/posts/preserving-the-past-exploring-the-sidewalk-archives-journey.webp"
 locale: "en"
 ---
 Time travel is often the stuff of science fiction, but for developers and historians, it is increasingly becoming a reality through digital archives. One such fascinating project is the Sidewalk Archive, a stunning collection that juxtaposes the earliest films with the present day.

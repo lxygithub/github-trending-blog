@@ -5,7 +5,7 @@ description: "The French electronic duo has revealed that creating the Grand The
 tags: [gta vi, rockstar games, justice, video game music, electronic music, soundtrack, game dev]
 slug: "justice-scores-gta-vi-the-duo-wrote-more-music-for-the-game"
 author: ""
-image: "/images/posts/justice-scores-gta-vi-the-duo-wrote-more-music-for-the-game.png"
+image: "/images/posts/justice-scores-gta-vi-the-duo-wrote-more-music-for-the-game.webp"
 locale: "en"
 ---
 The Grand Theft Auto franchise has long been a benchmark for open-world immersion, but the upcoming title is poised to redefine the role of music in gaming. French electronic duo Justice has recently been revealed as the creative force behind a massive portion of the game's audio landscape.

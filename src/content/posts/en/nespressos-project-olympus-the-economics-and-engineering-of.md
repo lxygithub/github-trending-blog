@@ -5,7 +5,7 @@ description: "Nespresso is reportedly optimizing its capsules to use less coffee
 tags: [nespresso, coffee, supply chain, manufacturing]
 slug: "nespressos-project-olympus-the-economics-and-engineering-of"
 author: ""
-image: "/images/posts/nespressos-project-olympus-the-economics-and-engineering-of.png"
+image: "/images/posts/nespressos-project-olympus-the-economics-and-engineering-of.webp"
 locale: "en"
 ---
 Nespresso is reportedly moving forward with a project designed to reduce the amount of coffee grounds used in its signature aluminum capsules. Dubbed internally as "Project Olympus," the initiative highlights the increasing pressure on hardware manufacturers to manage raw material costs in a volatile market.

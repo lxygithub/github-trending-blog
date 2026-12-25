@@ -5,7 +5,7 @@ description: "A quantitative hedge fund managed by Daniel Aschenbrenner saw a dr
 tags: [quantitative finance, hedge funds, investment losses, market correction]
 slug: "situational-awareness-fund-loses-65-of-assets-in-q3"
 author: ""
-image: "/images/posts/situational-awareness-fund-loses-65-of-assets-in-q3.png"
+image: "/images/posts/situational-awareness-fund-loses-65-of-assets-in-q3.webp"
 locale: "en"
 ---
 The hedge fund managed by Daniel Aschenbrenner, known for its quantitative and algorithmic investment strategies, has reported a severe market correction. The fund, often referred to by its strategy name, Situational Awareness, has informed investors that the value of their holdings has dropped by 65% during the third quarter.

@@ -5,7 +5,7 @@ description: "GameStop has fully liquidated its Bitcoin treasury, resulting in a
 tags: [bitcoin, gamestop, corporatetreasury, cryptocurrency, fintech]
 slug: "gamestop-liquidates-all-bitcoin-holdings-at-a-loss"
 author: ""
-image: "/images/posts/gamestop-liquidates-all-bitcoin-holdings-at-a-loss.png"
+image: "/images/posts/gamestop-liquidates-all-bitcoin-holdings-at-a-loss.webp"
 locale: "en"
 ---
 In a surprising turn of events for the retail and tech sectors, GameStop has officially exited its entire Bitcoin position. The video game retailer, famous for its volatile trading history, has sold off its remaining cryptocurrency assets, marking a definitive end to its experiment with digital treasury management.

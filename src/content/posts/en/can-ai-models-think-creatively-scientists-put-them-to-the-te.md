@@ -5,7 +5,7 @@ description: "Discover how researchers are challenging the boundaries of AI crea
 tags: [artificial intelligence, machine learning, ai research, creative ai]
 slug: "can-ai-models-think-creatively-scientists-put-them-to-the-te"
 author: ""
-image: "/images/posts/can-ai-models-think-creatively-scientists-put-them-to-the-te.png"
+image: "/images/posts/can-ai-models-think-creatively-scientists-put-them-to-the-te.webp"
 locale: "en"
 ---
 For years, the definition of "creativity" has been a hallmark of human intelligence. While Large Language Models (LLMs) can write poetry or code with impressive fluency, critics often argue they are merely regurgitating patterns from their training data rather than thinking creatively. A new line of research aims to settle this debate by stripping away reality and testing AI in simulated environments.

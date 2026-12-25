@@ -5,7 +5,7 @@ description: "As the developer community celebrates the holiday season, we refle
 tags: [christmas, developer community, software engineering, tech news, software development, career growth, holiday greetings]
 slug: "a-heartfelt-christmas-greeting-from-the-global-developer-com"
 author: ""
-image: "/images/posts/a-heartfelt-christmas-greeting-from-the-global-developer-com.png"
+image: "/images/posts/a-heartfelt-christmas-greeting-from-the-global-developer-com.webp"
 locale: "en"
 ---
 As the year draws to a close, the global technology sector pauses to celebrate the holiday season. In the spirit of gratitude and reflection, messages of warmth and well-wishes have been circulating among developers, engineers, and tech enthusiasts worldwide.

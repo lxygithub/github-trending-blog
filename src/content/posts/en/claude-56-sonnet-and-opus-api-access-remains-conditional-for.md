@@ -5,7 +5,7 @@ description: "Anthropic has released the powerful Claude 5.6 Sonnet and Opus mod
 tags: [anthropic, claude, ai models, api, machine learning, developer tools]
 slug: "claude-56-sonnet-and-opus-api-access-remains-conditional-for"
 author: ""
-image: "/images/posts/claude-56-sonnet-and-opus-api-access-remains-conditional-for.png"
+image: "/images/posts/claude-56-sonnet-and-opus-api-access-remains-conditional-for.webp"
 locale: "en"
 ---
 # Claude 5.6 Sonnet and Opus: API Access Remains Conditional for Developers

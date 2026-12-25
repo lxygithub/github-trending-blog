@@ -5,7 +5,7 @@ description: "At Tesla's annual shareholder meeting in Austin, the focus was on 
 tags: [tesla, elon musk, spacex, robotics, autonomous vehicles]
 slug: "tesla-shareholders-praise-robotaxi-and-robot-roadmaps-while"
 author: ""
-image: "/images/posts/tesla-shareholders-praise-robotaxi-and-robot-roadmaps-while.png"
+image: "/images/posts/tesla-shareholders-praise-robotaxi-and-robot-roadmaps-while.webp"
 locale: "en"
 ---
 Tesla’s annual shareholder meeting in Austin turned into a ninety-minute worship session for Elon Musk’s vision of the future. The mood was overwhelmingly positive among the investor base, who cheered Musk’s ambitious "sci-fi roadmap" that includes fleets of robotaxis and humanoid armies. For the duration of the meeting, shareholders seemed content to listen to a presentation focused on a utopian, "abundant" future driven by advanced artificial intelligence.

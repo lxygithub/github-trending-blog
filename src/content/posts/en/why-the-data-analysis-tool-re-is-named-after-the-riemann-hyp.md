@@ -5,7 +5,7 @@ description: "Discover the fascinating connection between a modern data analysis
 tags: [data analysis, riemann hypothesis, software development, mathematics, history of tech]
 slug: "why-the-data-analysis-tool-re-is-named-after-the-riemann-hyp"
 author: ""
-image: "/images/posts/why-the-data-analysis-tool-re-is-named-after-the-riemann-hyp.png"
+image: "/images/posts/why-the-data-analysis-tool-re-is-named-after-the-riemann-hyp.webp"
 locale: "en"
 ---
 When developers choose names for their tools and libraries, the decision is often driven by functionality, acronyms, or brevity. However, the origin of the data analysis tool 're' reveals a surprisingly deep connection to one of the most famous unsolved problems in mathematics: the Riemann Hypothesis.

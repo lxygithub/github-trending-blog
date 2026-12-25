@@ -5,7 +5,7 @@ description: "The Justice Department has reportedly directed the proceeds from a
 tags: [tiktok, technology law, government technology, software licensing]
 slug: "300m-tiktok-settlement-reportedly-used-to-fund-dc-arch-and-w"
 author: ""
-image: "/images/posts/300m-tiktok-settlement-reportedly-used-to-fund-dc-arch-and-w.png"
+image: "/images/posts/300m-tiktok-settlement-reportedly-used-to-fund-dc-arch-and-w.webp"
 locale: "en"
 ---
 A recent financial revelation has surfaced regarding the massive $330 million settlement originally agreed upon between the United States government and TikTok. Unlike typical legal settlements that resolve grievances by compensating victims or depositing funds into the Treasury, this initiative has taken an unexpected administrative turn.

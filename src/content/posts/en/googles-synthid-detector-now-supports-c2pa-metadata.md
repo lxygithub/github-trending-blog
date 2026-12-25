@@ -5,7 +5,7 @@ description: "Google expands its SynthID Detector to recognize C2PA content cred
 tags: [google, synthid, c2pa, ai integrity]
 slug: "googles-synthid-detector-now-supports-c2pa-metadata"
 author: ""
-image: "/images/posts/googles-synthid-detector-now-supports-c2pa-metadata.png"
+image: "/images/posts/googles-synthid-detector-now-supports-c2pa-metadata.webp"
 locale: "en"
 ---
 Google has expanded the capabilities of its AI content detection tool, SynthID, to now incorporate support for C2PA metadata. This integration is designed to significantly enhance the ability of developers and platforms to identify AI-generated or AI-edited media across the internet.

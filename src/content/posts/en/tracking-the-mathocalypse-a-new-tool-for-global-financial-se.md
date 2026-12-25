@@ -5,7 +5,7 @@ description: "Discover the new \"Mathocalypse Tracker\" designed to monitor a po
 tags: [security, ai, banking, malware, supercomputing]
 slug: "tracking-the-mathocalypse-a-new-tool-for-global-financial-se"
 author: ""
-image: "/images/posts/tracking-the-mathocalypse-a-new-tool-for-global-financial-se.png"
+image: "/images/posts/tracking-the-mathocalypse-a-new-tool-for-global-financial-se.webp"
 locale: "en"
 ---
 In the realm of cybersecurity and high-performance computing, theoretical threats are often the first step toward robust defense strategies. Recently, a new tool has emerged that addresses a frightening concept: the "Mathocalypse." This tracker allows developers and security researchers to monitor a potential scenario where a malicious actor utilizes supercomputing power to crash the global financial system through complex mathematical simulations.

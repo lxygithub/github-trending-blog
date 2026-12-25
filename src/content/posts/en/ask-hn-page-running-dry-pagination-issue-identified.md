@@ -5,7 +5,7 @@ description: "Developers reported the /ask page was showing only a handful of th
 tags: [hn, ask hn, pagination, web development, bug fixes]
 slug: "ask-hn-page-running-dry-pagination-issue-identified"
 author: ""
-image: "/images/posts/ask-hn-page-running-dry-pagination-issue-identified.png"
+image: "/images/posts/ask-hn-page-running-dry-pagination-issue-identified.webp"
 locale: "en"
 ---
 There has been noticeable confusion among users regarding the visibility of community questions over the past few weeks. The dedicated discussion page for user-submitted inquiries has appeared to be running dry, sparking a wave of inquiries on the platform.

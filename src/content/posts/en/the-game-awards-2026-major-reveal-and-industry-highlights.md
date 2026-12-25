@@ -5,7 +5,7 @@ description: "The Game Awards 2026 has concluded, bringing the biggest trailers 
 tags: [gaming, the game awards, tech news, game development]
 slug: "the-game-awards-2026-major-reveal-and-industry-highlights"
 author: ""
-image: "/images/posts/the-game-awards-2026-major-reveal-and-industry-highlights.png"
+image: "/images/posts/the-game-awards-2026-major-reveal-and-industry-highlights.webp"
 locale: "en"
 ---
 As the calendar turns to December, the tech world shifts its focus to one specific event that dictates the trajectory of the coming year: The Game Awards. While the holiday season traditionally signals a time for shopping and rest, developers know that this multihour extravaganza is the ultimate showcase for innovation and hype.

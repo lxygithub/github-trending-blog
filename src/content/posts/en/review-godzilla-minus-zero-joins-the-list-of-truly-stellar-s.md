@@ -5,7 +5,7 @@ description: "Director Takashi Yamazaki delivers a masterclass in visual effects
 tags: [godzilla, movies, vfx, takashi yamazaki, sequels, entertainment, film review]
 slug: "review-godzilla-minus-zero-joins-the-list-of-truly-stellar-s"
 author: ""
-image: "/images/posts/review-godzilla-minus-zero-joins-the-list-of-truly-stellar-s.png"
+image: "/images/posts/review-godzilla-minus-zero-joins-the-list-of-truly-stellar-s.webp"
 locale: "en"
 ---
 In the high-stakes world of blockbuster filmmaking, finding a sequel that truly stands out is a rare achievement. While many franchises struggle with the sophomore slump, *Godzilla Minus One* manages to break the mold. Director Takashi Yamazaki has crafted a film that not only honors its origins but also pushes the boundaries of what a monster movie can be, securing its place among the truly stellar sequels in cinematic history.

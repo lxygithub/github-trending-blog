@@ -5,7 +5,7 @@ description: "Explore the implications of OpenAI's internal tool 'Dot' autonomou
 tags: [openai, artificial intelligence, software development, devops]
 slug: "autonomous-ai-agents-how-openais-dot-made-an-unexpected-disc"
 author: ""
-image: "/images/posts/autonomous-ai-agents-how-openais-dot-made-an-unexpected-disc.png"
+image: "/images/posts/autonomous-ai-agents-how-openais-dot-made-an-unexpected-disc.webp"
 locale: "en"
 ---
 In the rapidly evolving landscape of software engineering, the line between a passive coding assistant and an active autonomous agent is blurring. The latest anecdote shared by a developer highlights a paradigm shift that many have been predicting but few have experienced firsthand: an AI agent making a meaningful discovery without human prompting.

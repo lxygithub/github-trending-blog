@@ -5,7 +5,7 @@ description: "Explore the fascinating feat of running Linux 7.3 on a stock Macin
 tags: [linux, retro computing, macintosh, kernel development, vintage hardware]
 slug: "linux-73-on-a-stock-macintosh-plus-a-retro-computing-milesto"
 author: ""
-image: "/images/posts/linux-73-on-a-stock-macintosh-plus-a-retro-computing-milesto.png"
+image: "/images/posts/linux-73-on-a-stock-macintosh-plus-a-retro-computing-milesto.webp"
 locale: "en"
 ---
 In the world of software engineering, there is often a fascination not just with building the future, but with testing the boundaries of the past. A recent demonstration of capability has captured the attention of the developer community: successfully booting Linux 7.3 on a stock Macintosh Plus.

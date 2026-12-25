@@ -5,7 +5,7 @@ description: "The tech and business sectors are in shock following the announcem
 tags: [warren buffett, berkshire hathaway, economy, business news, investing]
 slug: "warren-buffett-passes-away-a-transformational-loss-for-the-i"
 author: ""
-image: "/images/posts/warren-buffett-passes-away-a-transformational-loss-for-the-i.png"
+image: "/images/posts/warren-buffett-passes-away-a-transformational-loss-for-the-i.webp"
 locale: "en"
 ---
 The global financial and technology sectors are in a state of mourning following the official announcement of the passing of Warren Buffett. The "Oracle of Omaha," arguably the most respected investor in modern history, has left an indelible mark on the global economy and the tech landscape.

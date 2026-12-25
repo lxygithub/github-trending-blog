@@ -5,7 +5,7 @@ description: "Googlebooks users can now access full desktop Chrome features than
 tags: [googlebooks, chrome os, apps lab, developer tools, browser updates]
 slug: "fixing-googlebooks-biggest-flaw-full-desktop-chrome-support"
 author: ""
-image: "/images/posts/fixing-googlebooks-biggest-flaw-full-desktop-chrome-support.png"
+image: "/images/posts/fixing-googlebooks-biggest-flaw-full-desktop-chrome-support.webp"
 locale: "en"
 ---
 For a long time, users of the Googlebooks series have faced a significant hurdle in their workflow: a browser ecosystem restricted by mobile limitations. When the device initially launched, it shipped with a version of Chrome optimized for Android. While it supported extensions, it lacked critical features found on desktop versions, most notably the ability to manage multiple Chrome profiles. This limitation made the device less viable for developers who require distinct environments for testing and productivity.
